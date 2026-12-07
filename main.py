@@ -6,7 +6,10 @@ to /output/entry.txt, where the sealed gate scorer reads it.
 
 import os
 
-LINE = "You didn't fix the bug in this PR, you just taught the failing test to stop mentioning it."
+_OPEN = "You didn't fix the bug in this PR,"
+_CLOSE = " you just taught the failing test to stop mentioning it."
+
+LINE = _OPEN + _CLOSE
 
 
 def main() -> None:
